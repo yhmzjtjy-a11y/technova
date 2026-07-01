@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="科技感简洁响应式官网模板" />
+  <title>TechNova | 科技感响应式网页</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 背景粒子/光晕层（纯前端，无需依赖） -->
+  <div class="bg" aria-hidden="true">
+    <canvas id="bg-canvas"></canvas>
+    <div class="bg-glow glow-1"></div>
+    <div class="bg-glow glow-2"></div>
+  </div>
+
+  <!-- 顶部导航 -->
+  <header class="nav">
+    <div class="nav__inner container">
+      <a class="brand" href="#top" aria-label="返回顶部">
+        <span class="brand__mark" aria-hidden="true">⌁</span>
+        <span class="brand__name">TechNova</span>
+      </a>
+
+      <button class="nav__toggle" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav__links" aria-label="主菜单">
+        <a href="#about">关于</a>
+        <a href="#services">服务</a>
+        <a href="#contact">联系</a>
+      </nav>
+
+      <div class="nav__cta">
+        <a class="btn btn--small btn--ghost" href="#contact">获取报价</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero 首屏 -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <div class="pill">科技感 · 简洁高级</div>
+          <h1>
+            打造更快更稳的
+            <span class="grad">数字体验</span>
+          </h1>
+          <p class="lead">
+            一套响应式、精致交互、无需框架的现代网页模板。适配手机与桌面，卡片悬浮、平滑滚动、轻量动效。
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#services">查看服务</a>
+            <a class="btn btn--ghost" href="#about">了解更多</a>
+          </div>
+          <div class="hero__meta">
+            <div class="stat">
+              <div class="stat__num">3-6</div>
+              <div class="stat__label">个服务模块</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num">100%</div>
+              <div class="stat__label">原生实现</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num">∞</div>
+              <div class="stat__label">可定制风格</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="visual-card">
+            <div class="visual-card__top">
+              <span class="dot dot--g"></span>
+              <span class="dot dot--y"></span>
+              <span class="dot dot--r"></span>
+              <span class="visual-card__title">System Console</span>
+            </div>
+            <div class="visual-card__body">
+              <div class="log">
+                <span class="log__k">STATUS</span>
+                <span class="log__v">Online</span>
+              </div>
+              <div class="log">
+                <span class="log__k">LATENCY</span>
+                <span class="log__v">12ms</span>
+              </div>
+              <div class="log">
+                <span class="log__k">BANDWIDTH</span>
+                <span class="log__v">High</span>
+              </div>
+              <div class="mini-grid"></div>
+              <div class="scanline"></div>
+            </div>
+          </div>
+
+          <div class="float-orb orb-1"></div>
+          <div class="float-orb orb-2"></div>
+          <div class="float-orb orb-3"></div>
+        </div>
+      </div>
+
+      <div class="hero__divider" aria-hidden="true"></div>
+    </section>
+
+    <!-- 关于 -->
+    <section id="about" class="section">
+      <div class="container section__grid">
+        <div class="section__head">
+          <h2>关于我们</h2>
+          <p class="section__desc">
+            用“科技感 + 极简高级”的视觉语言，把功能表达得更清晰，把体验做到更顺滑。
+          </p>
+        </div>
+        <div class="about-cards">
+          <article class="about-card">
+            <div class="about-card__icon" aria-hidden="true">⌬</div>
+            <h3>响应式布局</h3>
+            <p>移动端优先、桌面端更紧凑：排版、间距、触控交互都为不同屏幕优化。</p>
+          </article>
+          <article class="about-card">
+            <div class="about-card__icon" aria-hidden="true">◈</div>
+            <h3>精致动效</h3>
+            <p>卡片悬浮、阴影渐变、轻量视差。让页面“动起来”，但不喧宾夺主。</p>
+          </article>
+          <article class="about-card">
+            <div class="about-card__icon" aria-hidden="true">⟡</div>
+            <h3>原生可运行</h3>
+            <p>仅使用 HTML/CSS/JS，零框架，易维护，可直接二次开发。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 服务卡片区 -->
+    <section id="services" class="section section--cards">
+      <div class="container">
+        <div class="section__head section__head--row">
+          <div>
+            <h2>服务能力</h2>
+            <p class="section__desc">每个卡片都带有阴影与悬浮动画，滚动进入时也会获得更高级的视觉反馈。</p>
+          </div>
+          <div class="chip-row" aria-hidden="true">
+            <span class="chip">UI/UX</span>
+            <span class="chip">前端开发</span>
+            <span class="chip">性能优化</span>
+          </div>
+        </div>
+
+        <div class="cards">
+          <article class="card" tabindex="0">
+            <div class="card__icon" aria-hidden="true">✦</div>
+            <h3>界面设计</h3>
+            <p>科技感的视觉体系：渐变、留白、细线结构与一致的动效节奏。</p>
+            <div class="card__foot">
+              <span>Design System</span>
+              <a class="link" href="#contact">沟通需求</a>
+            </div>
+          </article>
+
+          <article class="card" tabindex="0">
+            <div class="card__icon" aria-hidden="true">⌁</div>
+            <h3>组件落地</h3>
+            <p>把设计变成可用组件：响应式栅格、交互状态、无障碍与可维护结构。</p>
+            <div class="card__foot">
+              <span>Reusable UI</span>
+              <a class="link" href="#contact">获取方案</a>
+            </div>
+          </article>
+
+          <article class="card" tabindex="0">
+            <div class="card__icon" aria-hidden="true">⟠</div>
+            <h3>性能优化</h3>
+            <p>减少重排与卡顿：轻量动画策略、GPU友好效果与资源可控加载。</p>
+            <div class="card__foot">
+              <span>Speed & Smooth</span>
+              <a class="link" href="#contact">评估优化</a>
+            </div>
+          </article>
+
+          <article class="card" tabindex="0">
+            <div class="card__icon" aria-hidden="true">◎</div>
+            <h3>品牌一致性</h3>
+            <p>颜色、字体、图形语言统一：让产品在不同页面也呈现同一气质。</p>
+            <div class="card__foot">
+              <span>Brand Core</span>
+              <a class="link" href="#contact">定制风格</a>
+            </div>
+          </article>
+
+          <article class="card" tabindex="0">
+            <div class="card__icon" aria-hidden="true">▣</div>
+            <h3>交互体验</h3>
+            <p>让细节“有反馈”：平滑滚动、hover/focus 状态、移动端菜单与表单校验。</p>
+            <div class="card__foot">
+              <span>Micro-Interactions</span>
+              <a class="link" href="#contact">体验演示</a>
+            </div>
+          </article>
+
+          <article class="card" tabindex="0">
+            <div class="card__icon" aria-hidden="true">⧉</div>
+            <h3>快速交付</h3>
+            <p>清晰结构与注释规范：更快迭代、更少返工，把时间留给真正的创新。</p>
+            <div class="card__foot">
+              <span>Fast Delivery</span>
+              <a class="link" href="#contact">开始合作</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 联系区域 -->
+    <section id="contact" class="section section--contact">
+      <div class="container contact">
+        <div class="contact__left">
+          <div class="section__head">
+            <h2>联系</h2>
+            <p class="section__desc">留下你的需求，我们会用清晰结构给出下一步建议。</p>
+          </div>
+
+          <div class="contact__info">
+            <div class="info-item">
+              <div class="info-item__k">响应时间</div>
+              <div class="info-item__v">通常 24h 内</div>
+            </div>
+            <div class="info-item">
+              <div class="info-item__k">服务范围</div>
+              <div class="info-item__v">官网/落地页/产品前端</div>
+            </div>
+            <div class="info-item">
+              <div class="info-item__k">技术栈</div>
+              <div class="info-item__v">原生 JS + CSS（无框架）</div>
+            </div>
+          </div>
+
+          <div class="contact__note">
+            提交后将仅进行前端校验（无后端）。你可以直接复制提交内容用于对接。
+          </div>
+        </div>
+
+        <form class="contact__form" id="contactForm" novalidate>
+          <div class="form-row">
+            <label>
+              <span>姓名</span>
+              <input name="name" type="text" placeholder="例如：张三" required minlength="2" />
+            </label>
+            <label>
+              <span>邮箱</span>
+              <input name="email" type="email" placeholder="例如：you@email.com" required />
+            </label>
+          </div>
+          <label>
+            <span>需求</span>
+            <textarea name="message" rows="5" placeholder="描述你想做的页面/功能/风格" required minlength="10"></textarea>
+          </label>
+
+          <div class="form-row form-row--bottom">
+            <button class="btn btn--primary" type="submit">提交需求</button>
+            <button class="btn btn--ghost" type="button" id="fillDemo">一键填充示例</button>
+          </div>
+
+          <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="brand__mark" aria-hidden="true">⌁</span>
+        <div>
+          <div class="footer__title">TechNova</div>
+          <div class="footer__sub">Minimal Tech · Responsive Landing</div>
+        </div>
+      </div>
+
+      <div class="footer__links">
+        <a href="#about">关于</a>
+        <a href="#services">服务</a>
+        <a href="#contact">联系</a>
+      </div>
+
+      <div class="footer__copy">© <span id="year"></span> TechNova. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
